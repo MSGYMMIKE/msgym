@@ -43,8 +43,8 @@
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 47.0815,
-      "longitude": 8.4435
+      "latitude": 47.0888,
+      "longitude": 8.4450
     },
     "openingHours": "Mo-Su 00:00-24:00",
     "priceRange": "CHF 250 - CHF 590",
@@ -516,7 +516,7 @@
   .features-bg { background: var(--black-soft); }
   .features-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 1px; background: var(--border);
     margin-top: 3.5rem;
   }
@@ -1026,7 +1026,7 @@
 <div class="mobile-menu" id="mobileMenu">
   <button class="mobile-close" id="mobileClose">✕</button>
   <a href="#features" onclick="closeMobile()">Angebot</a>
-  <a href="#pricing" onclick="closeMobile()">Preise</a>
+  <a href="#pricing" onclick="closeMobile()">Preise / Mitglied werden</a>
   <a href="#booking" onclick="closeMobile()">Termin buchen</a>
   <a href="#personaltraining" onclick="closeMobile()">Personaltraining</a>
   <a href="#about" onclick="closeMobile()">Über uns</a>
@@ -1112,10 +1112,22 @@
         <p class="feature-desc">Gesichtserkennung für reibungslosen, schlüssellosen Einlass — rund um die Uhr.</p>
       </div>
       <div class="feature-card reveal reveal-delay-4">
-        <span class="feature-icon">🅿️</span>
+        <span class="feature-icon">📐</span>
         <div class="feature-num">400m²</div>
         <div class="feature-title">Grosszügige Fläche</div>
-        <p class="feature-desc">Gratis Parkplätze direkt vor dem Studio. Kein Stress, kein Umweg.</p>
+        <p class="feature-desc">Viel Platz auf zwei Etagen für Kraft, Ausdauer und Beweglichkeit.</p>
+      </div>
+      <div class="feature-card reveal reveal-delay-1">
+        <span class="feature-icon">🅿️</span>
+        <div class="feature-num">Gratis</div>
+        <div class="feature-title">Parkplätze</div>
+        <p class="feature-desc">Direkt vor dem Studio. Kein Stress, kein Umweg.</p>
+      </div>
+      <div class="feature-card reveal reveal-delay-2">
+        <span class="feature-icon">🚿</span>
+        <div class="feature-num">Inklusive</div>
+        <div class="feature-title">Duschen & Garderobe</div>
+        <p class="feature-desc">Bei allen Abos dabei, damit du frisch in den Tag startest.</p>
       </div>
     </div>
   </div>
@@ -1262,6 +1274,19 @@
           <li>*Inkl. 20 CHF Zutrittsgebühr</li>
         </ul>
         <a href="https://form.jotform.com/260970382846062" target="_blank" class="btn-pricing">Mitglied werden</a>
+      </div>
+
+      <div class="pricing-card reveal reveal-delay-1">
+        <span class="pricing-name">Einzeleintritt</span>
+        <div class="pricing-price">CHF 20</div>
+        <div class="pricing-period">Für Gäste</div>
+        <ul class="pricing-features">
+          <li>Zutritt für einen Tag</li>
+          <li>Nach Voranmeldung</li>
+          <li>Oder an der Tageskasse, falls besetzt</li>
+          <li>Inkl. Duschen / Garderobe</li>
+        </ul>
+        <a href="https://wa.me/41772936563?text=Hallo%2C%20ich%20m%C3%B6chte%20einen%20Einzeleintritt%20am%20%28Datum%29%20um%20%28Zeit%29." target="_blank" class="btn-pricing">Per WhatsApp anfragen</a>
       </div>
 
     </div>
